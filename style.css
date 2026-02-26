@@ -1,0 +1,23 @@
+:root {
+--dark-blue: #000000;
+
+}
+
+.container {
+color: var(--dark-blue);
+font-size: 20px;
+font-weight: bold;
+min-height: 100vh;
+background-color: rgb(255, 255, 255);
+}
+
+.row {
+border: 1px solid black;
+min-height: 50px;
+}
+
+[class^="col-"] {
+border: 1px solid black;
+min-height: 50px;
+}
+bg-primary {
